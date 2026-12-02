@@ -1,2 +1,3 @@
 ts,instrument,expiry,spot,atm,pcr,ce_oi,pe_oi,strikes,spot_hma,anchor_ce_h,anchor_ce_ltp,anchor_pe_h,anchor_pe_ltp,source
 2026-12-02T09:48:03+05:30,NIFTY,2026-12-08,25657.8,25650,1.0761,56358510,60648315,50,25824.19,329.15,223.8,208.6,196.35,public-candle-OI
+2026-12-02T10:06:03+05:30,NIFTY,2026-12-08,25633.45,25650,1.0201,61257755,62486190,50,25749.62,329.15,212.55,219.45,209.8,public-candle-OI
