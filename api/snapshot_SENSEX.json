@@ -1,81 +1,81 @@
 {
   "schema": 1,
   "stale": false,
-  "generated": "2026-10-30T15:46:25+05:30",
+  "generated": "2026-12-02T09:50:41+05:30",
   "source": "github-actions/public-candle-OI",
   "instrument": "SENSEX",
-  "session": "2026-10-30",
-  "expiry": "2026-11-05",
-  "spot": 74459.53,
-  "atm": 74500,
+  "session": "2026-12-02",
+  "expiry": "2026-12-03",
+  "spot": 83557.15,
+  "atm": 83600,
   "vix": null,
   "ladder": [
     {
-      "level": 72901,
+      "level": 81797,
       "pivot": false
     },
     {
-      "level": 73441,
+      "level": 82369,
       "pivot": false
     },
     {
-      "level": 73985,
+      "level": 82945,
       "pivot": false
     },
     {
-      "level": 74529,
+      "level": 83521,
       "pivot": true
     },
     {
-      "level": 75077,
+      "level": 84101,
       "pivot": false
     },
     {
-      "level": 75625,
+      "level": 84681,
       "pivot": false
     },
     {
-      "level": 76177,
+      "level": 85265,
       "pivot": false
     }
   ],
   "five_min": {
-    "high": 74304.85,
-    "low": 74109.31,
-    "critical_resistance": 74498.86,
-    "strong_support": 73915.81
+    "high": 84122.1,
+    "low": 83706.88,
+    "critical_resistance": 84341.74,
+    "strong_support": 83488.32
   },
   "day": {
-    "high": 74742.59,
-    "low": 74082.03,
-    "support": 74469.2,
-    "resistance": 74354.21,
+    "high": 84122.1,
+    "low": 83537.64,
+    "support": 83832.06,
+    "resistance": 83826.67,
     "previous_session": false
   },
   "referral": {
-    "time": "15:25",
+    "time": "09:45",
     "matches": 0,
-    "qualified": 75,
-    "scanned": 75,
-    "basis": 340.47,
+    "qualified": 7,
+    "scanned": 7,
+    "basis": 510.75,
     "state": "PREMIUM",
     "up": {
-      "level": 74800.0,
+      "level": 84117.55,
       "watch": "SPOT"
     },
     "down": {
-      "level": 74393.08,
+      "level": 83541.83,
       "watch": "FUTURE"
     }
   },
   "futures": {
-    "expiry": "2026-11-26"
+    "expiry": "2026-12-31"
   },
   "pcr": {
-    "near": 1.2266,
-    "atm": 1.0733,
-    "ce_oi": 3337080,
-    "pe_oi": 4093220,
+    "near": 0.9071,
+    "atm": 0.9828,
+    "ce_oi": 19680620,
+    "pe_oi": 17851500,
     "app_pcr_range": null
   },
   "spcl": {
@@ -91,9 +91,9 @@
   "suggested": {
     "pe_strike": null,
     "ce_strike": null,
-    "anchor_ce_ltp": 515.8,
-    "anchor_pe_ltp": 571.65,
-    "spot_hma": 74438.67
+    "anchor_ce_ltp": 373.2,
+    "anchor_pe_ltp": 420.6,
+    "spot_hma": 84175.07
   },
   "app_log_age_min": null
 }
