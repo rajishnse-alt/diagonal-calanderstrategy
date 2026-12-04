@@ -1,19 +1,15 @@
 {
   "schema": 1,
   "stale": false,
-  "generated": "2026-12-04T10:35:16+05:30",
+  "generated": "2026-12-04T10:53:27+05:30",
   "source": "github-actions/public-candle-OI",
   "instrument": "SENSEX",
   "session": "2026-12-04",
   "expiry": "2026-12-10",
-  "spot": 83749.67,
-  "atm": 83700,
+  "spot": 84071.79,
+  "atm": 84100,
   "vix": null,
   "ladder": [
-    {
-      "level": 81797,
-      "pivot": false
-    },
     {
       "level": 82369,
       "pivot": false
@@ -24,11 +20,11 @@
     },
     {
       "level": 83521,
-      "pivot": true
+      "pivot": false
     },
     {
       "level": 84101,
-      "pivot": false
+      "pivot": true
     },
     {
       "level": 84681,
@@ -36,6 +32,10 @@
     },
     {
       "level": 85265,
+      "pivot": false
+    },
+    {
+      "level": 85849,
       "pivot": false
     }
   ],
@@ -46,25 +46,25 @@
     "strong_support": 83079.42
   },
   "day": {
-    "high": 83920.05,
+    "high": 84164.51,
     "low": 82962.25,
-    "support": 83630.36,
+    "support": 83874.4,
     "resistance": 83250.28,
     "previous_session": false
   },
   "referral": {
-    "time": "10:30",
+    "time": "10:50",
     "matches": 0,
-    "qualified": 15,
-    "scanned": 16,
-    "basis": 406.41,
+    "qualified": 19,
+    "scanned": 20,
+    "basis": 463.21,
     "state": "PREMIUM",
     "up": {
-      "level": 84220.0,
+      "level": 84535.0,
       "watch": "SPOT"
     },
     "down": {
-      "level": 83686.62,
+      "level": 84002.65,
       "watch": "FUTURE"
     }
   },
@@ -72,10 +72,10 @@
     "expiry": "2026-12-31"
   },
   "pcr": {
-    "near": 1.4267,
-    "atm": 1.1858,
-    "ce_oi": 2990020,
-    "pe_oi": 4265720,
+    "near": 1.3053,
+    "atm": 0.5824,
+    "ce_oi": 3306200,
+    "pe_oi": 4315540,
     "app_pcr_range": null
   },
   "spcl": {
@@ -91,9 +91,9 @@
   "suggested": {
     "pe_strike": null,
     "ce_strike": null,
-    "anchor_ce_ltp": 834.5,
-    "anchor_pe_ltp": 604.65,
-    "spot_hma": 83571.53
+    "anchor_ce_ltp": 739.05,
+    "anchor_pe_ltp": 684.4,
+    "spot_hma": 83760.24
   },
   "app_log_age_min": null
 }
