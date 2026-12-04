@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "stale": false,
-  "generated": "2026-12-03T15:40:08+05:30",
+  "generated": "2026-12-04T09:40:12+05:30",
   "source": "github-actions/public-candle-OI",
   "instrument": "NIFTY",
-  "session": "2026-12-03",
+  "session": "2026-12-04",
   "expiry": "2026-12-08",
-  "spot": 25613.65,
+  "spot": 25603.6,
   "atm": 25600,
   "vix": null,
   "ladder": [
@@ -40,31 +40,31 @@
     }
   ],
   "five_min": {
-    "high": 25820.0,
-    "low": 25754.65,
-    "critical_resistance": 25887.42,
-    "strong_support": 25687.4
+    "high": 25699.6,
+    "low": 25571.95,
+    "critical_resistance": 25766.7,
+    "strong_support": 25505.18
   },
   "day": {
-    "high": 25820.0,
-    "low": 25480.75,
-    "support": 25659.31,
-    "resistance": 25640.38,
+    "high": 25699.6,
+    "low": 25567.3,
+    "support": 25539.29,
+    "resistance": 25727.2,
     "previous_session": false
   },
   "referral": {
-    "time": "15:25",
+    "time": "09:35",
     "matches": 0,
-    "qualified": 75,
-    "scanned": 75,
-    "basis": 171.25,
+    "qualified": 5,
+    "scanned": 5,
+    "basis": 132.4,
     "state": "PREMIUM",
     "up": {
-      "level": 25800.0,
+      "level": 25774.8,
       "watch": "SPOT"
     },
     "down": {
-      "level": 25613.65,
+      "level": 25598.9,
       "watch": "FUTURE"
     }
   },
@@ -72,10 +72,10 @@
     "expiry": "2026-12-29"
   },
   "pcr": {
-    "near": 1.0423,
-    "atm": 1.1712,
-    "ce_oi": 65014625,
-    "pe_oi": 67764060,
+    "near": 1.1993,
+    "atm": 2.1201,
+    "ce_oi": 87175270,
+    "pe_oi": 104550875,
     "app_pcr_range": null
   },
   "spcl": {
@@ -91,9 +91,9 @@
   "suggested": {
     "pe_strike": null,
     "ce_strike": null,
-    "anchor_ce_ltp": 220.15,
-    "anchor_pe_ltp": 131.25,
-    "spot_hma": 25615.65
+    "anchor_ce_ltp": 196.9,
+    "anchor_pe_ltp": 151.7,
+    "spot_hma": 25621.16
   },
   "app_log_age_min": null
 }
