@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "stale": false,
-  "generated": "2026-12-04T13:17:03+05:30",
+  "generated": "2026-12-04T13:34:57+05:30",
   "source": "github-actions/public-candle-OI",
   "instrument": "BANKNIFTY",
   "session": "2026-12-04",
   "expiry": "2026-12-29",
-  "spot": 64258.75,
-  "atm": 64300,
+  "spot": 64100.5,
+  "atm": 64100,
   "vix": null,
   "ladder": [
     {
@@ -53,18 +53,18 @@
     "previous_session": false
   },
   "referral": {
-    "time": "13:15",
+    "time": "13:30",
     "matches": 0,
-    "qualified": 42,
-    "scanned": 49,
-    "basis": 291.25,
+    "qualified": 45,
+    "scanned": 52,
+    "basis": 317.7,
     "state": "PREMIUM",
     "up": {
-      "level": 64550.0,
+      "level": 64472.4,
       "watch": "SPOT"
     },
     "down": {
-      "level": 64246.8,
+      "level": 64082.7,
       "watch": "FUTURE"
     }
   },
@@ -72,10 +72,10 @@
     "expiry": "2026-12-29"
   },
   "pcr": {
-    "near": 0.7921,
-    "atm": 0.55,
-    "ce_oi": 4839180,
-    "pe_oi": 3833010,
+    "near": 0.9278,
+    "atm": 0.7938,
+    "ce_oi": 5116170,
+    "pe_oi": 4746960,
     "app_pcr_range": null
   },
   "spcl": {
@@ -91,9 +91,9 @@
   "suggested": {
     "pe_strike": null,
     "ce_strike": null,
-    "anchor_ce_ltp": 1244.0,
-    "anchor_pe_ltp": 1036.95,
-    "spot_hma": 64123.42
+    "anchor_ce_ltp": 1276.85,
+    "anchor_pe_ltp": 984.2,
+    "spot_hma": 64111.88
   },
   "app_log_age_min": null
 }
