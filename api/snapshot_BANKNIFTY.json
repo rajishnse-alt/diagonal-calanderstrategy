@@ -1,15 +1,19 @@
 {
   "schema": 1,
   "stale": false,
-  "generated": "2026-12-15T13:08:15+05:30",
+  "generated": "2026-12-16T10:03:13+05:30",
   "source": "github-actions/public-candle-OI",
   "instrument": "BANKNIFTY",
-  "session": "2026-12-15",
+  "session": "2026-12-16",
   "expiry": "2026-12-29",
-  "spot": 64184.45,
-  "atm": 64200,
+  "spot": 63500.25,
+  "atm": 63500,
   "vix": null,
   "ladder": [
+    {
+      "level": 62001,
+      "pivot": false
+    },
     {
       "level": 62501,
       "pivot": false
@@ -20,11 +24,11 @@
     },
     {
       "level": 63505,
-      "pivot": false
+      "pivot": true
     },
     {
       "level": 64009,
-      "pivot": true
+      "pivot": false
     },
     {
       "level": 64517,
@@ -33,38 +37,34 @@
     {
       "level": 65025,
       "pivot": false
-    },
-    {
-      "level": 65537,
-      "pivot": false
     }
   ],
   "five_min": {
-    "high": 64824.55,
-    "low": 64390.9,
-    "critical_resistance": 64993.81,
-    "strong_support": 64222.78
+    "high": 64008.95,
+    "low": 63752.75,
+    "critical_resistance": 64176.08,
+    "strong_support": 63586.29
   },
   "day": {
-    "high": 64843.45,
-    "low": 63950.05,
-    "support": 64588.81,
-    "resistance": 64202.93,
+    "high": 64008.95,
+    "low": 63250.25,
+    "support": 63755.95,
+    "resistance": 63501.75,
     "previous_session": false
   },
   "referral": {
-    "time": "13:05",
+    "time": "10:00",
     "matches": 0,
-    "qualified": 46,
-    "scanned": 47,
-    "basis": 268.3,
+    "qualified": 10,
+    "scanned": 10,
+    "basis": 276.75,
     "state": "PREMIUM",
     "up": {
-      "level": 64460.0,
+      "level": 63777.0,
       "watch": "SPOT"
     },
     "down": {
-      "level": 64142.15,
+      "level": 63430.55,
       "watch": "FUTURE"
     }
   },
@@ -72,10 +72,10 @@
     "expiry": "2026-12-29"
   },
   "pcr": {
-    "near": 0.842,
-    "atm": 0.7753,
-    "ce_oi": 6427650,
-    "pe_oi": 5412210,
+    "near": 0.9176,
+    "atm": 1.0047,
+    "ce_oi": 5192040,
+    "pe_oi": 4764330,
     "app_pcr_range": null
   },
   "spcl": {
@@ -91,9 +91,9 @@
   "suggested": {
     "pe_strike": null,
     "ce_strike": null,
-    "anchor_ce_ltp": 952.0,
-    "anchor_pe_ltp": 707.65,
-    "spot_hma": 64093.76
+    "anchor_ce_ltp": 966.6,
+    "anchor_pe_ltp": 704.75,
+    "spot_hma": 63715.79
   },
   "app_log_age_min": null
 }
